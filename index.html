@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Healthcare Support App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Healthcare Support</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#patient">Patient</a>
+        <a href="#volunteer">Volunteer</a>
+        <a href="#chatbot">AI Assistant</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Your Health, Our Priority</h2>
+    <p>Connecting patients and volunteers efficiently.</p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>We help patients connect with volunteers and healthcare support services.</p>
+</section>
+
+<section id="patient">
+    <h2>Patient Support Form</h2>
+    <form id="patientForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Describe your issue" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<section id="volunteer">
+    <h2>Volunteer Registration</h2>
+    <form id="volunteerForm">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Skills" required>
+        <button type="submit">Register</button>
+    </form>
+</section>
+
+<section id="chatbot">
+    <h2>AI FAQ Assistant</h2>
+
+    <div class="chatbox">
+        <div id="messages"></div>
+
+        <input
+        type="text"
+        id="userInput"
+        placeholder="Ask a question...">
+
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Healthcare Support Web App</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
